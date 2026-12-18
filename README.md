@@ -11,8 +11,6 @@ Frontend .......... React, JavaScript (ES6+), HTML/CSS, Tailwind CSS, Vite
 Backend ........... Node.js, Express, MongoDB (Mongoose, Atlas), MySQL
 Triển khai ........ Docker, Cloudflare, Vercel, Render
 Kiểm thử .......... node:test, Playwright, Postman
-Đang học .......... Java
-Đang tìm .......... Thực tập Fullstack / Frontend tại TP.HCM
 Email ............. thanhtoan06042005@gmail.com
 ```
 
