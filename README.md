@@ -12,8 +12,8 @@ Với 2 năm kinh nghiệm làm kho và quản lý shop, mình hiểu người b
 - **[AnLiving](https://github.com/ntoan64/anliving)**: web cho thuê phòng, có trang quản lý và cổng cho cư dân báo hỏng. Đang chạy thật tại [anlivingspaces.com](https://anlivingspaces.com).  
   React, Node.js, Express, MongoDB, Docker, Cloudflare
 
-- **[Watchaholic](https://github.com/ntoan64/watchaholic)**: quản lý kho và bán hàng (POS) cho cửa hàng đồng hồ, đang dùng hằng ngày.  
-  Node.js, Express, MongoDB, Vercel
+- **[Watchaholic](https://github.com/ntoan64/watchaholic)**: quản lý kho và bán hàng (POS) cho cửa hàng đồng hồ, kèm trang cho khách xem hàng; đã chạy thật tại cửa hàng trong năm 2026.  
+  Node.js, Express, MongoDB, Cloudinary, Vercel
 
 - **[Relic TCG](https://github.com/ntoan64/relic-tcg)**: quản lý sản phẩm, tồn kho, giá, khách hàng và đơn cho shop thẻ bài.  
   MongoDB, Render
@@ -21,7 +21,7 @@ Với 2 năm kinh nghiệm làm kho và quản lý shop, mình hiểu người b
 - **[Quản lý cửa hàng xe máy](https://github.com/ntoan64/quan-ly-xe-may)**: đồ án môn học, gồm web bán xe, giỏ hàng, đặt hàng và trang quản trị.  
   C#, ASP.NET MVC, Razor, Tailwind CSS, MySQL
 
-Code của AnLiving, Watchaholic và Relic TCG để riêng tư vì đang dùng cho kinh doanh thật.
+Code của AnLiving, Watchaholic và Relic TCG để riêng tư vì là phần mềm dùng cho kinh doanh thật.
 
 ## Kỹ năng
 
