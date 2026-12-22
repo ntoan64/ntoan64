@@ -1,4 +1,4 @@
-# Nguyễn Thanh Toàn
+# Nguyễn Thanh Toàn (Ted)
 
 Sinh viên năm cuối ngành Công nghệ phần mềm, HUFLIT (2023 – 2027), sống tại TP. Hồ Chí Minh.
 
