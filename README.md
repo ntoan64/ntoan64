@@ -6,7 +6,7 @@ Với 2 năm kinh nghiệm làm kho và quản lý shop, mình hiểu người b
 
 ## Dự án
 
-- **[Relic](https://github.com/ntoan64/relic-giao-dien)**: máy ghi âm AI, biến lời nói thành lời chép, biên bản và việc có nhắc. Dự án hai người, mình làm toàn bộ phần mềm gồm máy chủ, web và app điện thoại. Repo công khai chứa phần giao diện, chạy bằng dữ liệu mẫu. Tạm dừng từ tháng 12/2026.  
+- **[Relic](https://github.com/ntoan64/relic-giao-dien)**: máy ghi âm AI, biến lời nói thành lời chép, biên bản và việc có nhắc. Dự án hai người, mình làm toàn bộ phần mềm gồm máy chủ, web và app điện thoại. Repo công khai chứa phần giao diện, chạy bằng dữ liệu mẫu.  
   Flutter, JavaScript, Cloudflare Workers, D1, R2
 
 - **[AnLiving](https://github.com/ntoan64/anliving)**: web cho thuê phòng, có trang quản lý và cổng cho cư dân báo hỏng. Đang chạy thật tại [anlivingspaces.com](https://anlivingspaces.com).  
